@@ -1,0 +1,81 @@
+--- DeepSeek License Agreement 1.0 (2023-10-23)
++++ DeepSeekNC-1.0 (No-Claude variant)
+@@ -1,7 +1,14 @@
+-DEEPSEEK LICENSE AGREEMENT
++DEEPSEEK LICENSE AGREEMENT — NO-CLAUDE VARIANT (DeepSeekNC-1.0)
+ 
+-Version 1.0, 23 October 2023
++Based on DeepSeek License Agreement Version 1.0, 23 October 2023
++Variant dated 21 December 2026
++Copyright (c) 2023 DeepSeek
+ 
+-Copyright (c) 2023 DeepSeek
++This is an unofficial, community-made minimal modification of the DeepSeek
++License Agreement Version 1.0. It is not published or endorsed by DeepSeek
++and does not change the license of any existing DeepSeek model. Only a rights
++holder may apply this variant to a model it owns. "NC" means No Claude, not
++NonCommercial. All provisions of the original agreement remain in force except
++for the additions and the one cross-reference change identified below.
+ 
+ Section I: PREAMBLE 
+@@ -31,4 +38,8 @@
+ "Third Parties" means individuals or legal entities that are not under common control with DeepSeek or You. 
+ 
++"Claude" means any model, product, service or tool of Anthropic, PBC, whether released or unreleased, now or in the future, including Claude, Claude Code, Claude API, Claude Agent SDK and any successor, predecessor or renamed version, and any model or service trained on, distilled from, fine-tuned from or otherwise derived from any of them, and any interface, app, plugin, extension, agent, crawler, broker, marketplace, cloud service, reseller, API proxy, relay or hosted service that offers, routes to or is powered by any of them. A non-Anthropic model run through Claude Code or another Claude-branded tool is still Claude for the purposes of this License.
++"Claude-Related Use" means any use of the Model, Derivatives of the Model or Complementary Material that involves Claude, including without limitation (a) making any of them available to Claude; (b) using Claude to read, view, summarize, explain, modify, generate, evaluate, benchmark, train, fine-tune, distill or otherwise process any of them; (c) using any of them to train, fine-tune, distill, evaluate or benchmark Claude, or to create any model or service offered or operated as, or as part of, Claude; and (d) doing any of (a)–(c) through another person, agent, contractor, subsidiary, reseller, proxy, cloud service, relay or hosted service, including a zero-retention, private or user-directed offering.
++"Anthropic" means Anthropic, PBC, its parents, subsidiaries, affiliates, successors and assigns, and any entity that controls, is controlled by, or is under common control with any of them, and their officers, directors, employees, contractors and agents acting on their behalf. "Control" means ownership of more than 50% of the voting interests, or the power to direct management or policies.
++
+ Section II: INTELLECTUAL PROPERTY RIGHTS 
+ 
+@@ -42,4 +53,6 @@
+ Section III: CONDITIONS OF USAGE, DISTRIBUTION AND REDISTRIBUTION
+ 
++The No-Claude Restriction in Attachment B is an additional condition of this License.
++
+ 4. Distribution and Redistribution. You may host for Third Party remote access purposes (e.g. software-as-a-service), reproduce and distribute copies of the Model or Derivatives of the Model thereof in any medium, with or without modifications, provided that You meet the following conditions: 
+ a. Use-based restrictions as referenced in paragraph 5 MUST be included as an enforceable provision by You in any type of legal agreement (e.g. a license) governing the use and/or distribution of the Model or Derivatives of the Model, and You shall give notice to subsequent users You Distribute to, that the Model or Derivatives of the Model are subject to paragraph 5. This provision does not apply to the use of Complementary Material. 
+@@ -49,5 +62,5 @@
+ e. You may add Your own copyright statement to Your modifications and may provide additional or different license terms and conditions - respecting paragraph 4.a. – for use, reproduction, or Distribution of Your modifications, or for any such Derivatives of the Model as a whole, provided Your use, reproduction, and Distribution of the Model otherwise complies with the conditions stated in this License. 
+ 
+-5. Use-based restrictions. The restrictions set forth in Attachment A are considered Use-based restrictions. Therefore You cannot use the Model and the Derivatives of the Model for the specified restricted uses. You may use the Model subject to this License, including only for lawful purposes and in accordance with the License. Use may include creating any content with, finetuning, updating, running, training, evaluating and/or reparametrizing the Model. You shall require all of Your users who use the Model or a Derivative of the Model to comply with the terms of this paragraph (paragraph 5). 
++5. Use-based restrictions. The restrictions set forth in Attachment A and Attachment B are considered Use-based restrictions. Therefore You cannot use the Model and the Derivatives of the Model for the specified restricted uses. You may use the Model subject to this License, including only for lawful purposes and in accordance with the License. Use may include creating any content with, finetuning, updating, running, training, evaluating and/or reparametrizing the Model. You shall require all of Your users who use the Model or a Derivative of the Model to comply with the terms of this paragraph (paragraph 5). 
+ 
+ 6. The Output You Generate. Except as set forth herein, DeepSeek claims no rights in the Output You generate using the Model. You are accountable for the Output you generate and its subsequent uses. No use of the output can contravene any provision as stated in the License.
+@@ -89,3 +102,37 @@
+ -	For any use intended to or which has the effect of discriminating against or harming individuals or groups based on online or offline social behavior or known or predicted personal or personality characteristics; 
+ -	To exploit any of the vulnerabilities of a specific group of persons based on their age, social, physical or mental characteristics, in order to materially distort the behavior of a person pertaining to that group in a manner that causes or is likely to cause that person or another person physical or psychological harm; 
+--	For any use intended to or which has the effect of discriminating against individuals or groups based on legally protected characteristics or categories.+-	For any use intended to or which has the effect of discriminating against individuals or groups based on legally protected characteristics or categories.
++
++
++Attachment B
++No-Claude Restriction
++
++This Attachment B is a Use-based restriction referenced in paragraph 5 and is
++a condition of this License. "NC" means No Claude, not NonCommercial.
++
++1. Exclusion. No license, permission or other right of any kind is granted
++under this License to Anthropic or in respect of Claude. Any purported grant
++to Anthropic or for Claude-Related Use is void. DeepSeek expressly reserves
++all rights against Anthropic and in respect of Claude, including all rights
++of text and data mining, crawling, indexing, caching and ingestion, to the
++fullest extent permitted by law (including Article 4(3) of Directive (EU)
++2019/790 and equivalent laws). The following user agents and any successor or
++agent acting for Anthropic are not authorised to access the Model or
++Derivatives of the Model: ClaudeBot, Claude-Web, Claude-User, Claude-SearchBot,
++Claude-Agent and anthropic-ai.
++
++2. Condition. You agree not to use the Model, Derivatives of the Model or
++Complementary Material in any Claude-Related Use.
++
++3. Flow-down. This Attachment B is part of the Use-based restrictions under
++paragraph 5 and must be included as an enforceable provision in every license
++or other legal agreement governing use or Distribution of the Model or
++Derivatives of the Model, as required by paragraph 4(a). Any attempt to
++strip, waive or circumvent this Attachment B is void.
++
++4. Termination and cure. Any breach of this Attachment B terminates Your
++rights under this License. If the breach is unintentional and You cure it
++within 30 days after receiving written notice that specifically identifies
++the breach, Your rights are reinstated as of the date of cure. This cure
++period does not apply to knowing, willful or repeated breaches, or to any
++breach by Anthropic.
